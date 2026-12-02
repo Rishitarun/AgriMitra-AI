@@ -1,0 +1,12 @@
+{
+  "name": "Remix Remix AgriMitra AI – Smart Agriculture Assistant",
+  "description": "Comprehensive AI-powered agriculture platform for Indian and Karnataka farmers featuring plant disease detection, crop recommendations, APMC market prices, weather forecasts, soil analysis, and bilingual support in English and Kannada.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
